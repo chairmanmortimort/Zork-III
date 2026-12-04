@@ -1,8 +1,8 @@
 [tool]
-id          = "com.thelightphone.zork3"
+id          = "com.mortimort.zork3"
 label       = "Zork III"
-versionCode = 5
-versionName = "1.2.1"
+versionCode = 6
+versionName = "1.2.2"
 permissions = []
 orientation = "portrait"
 # Target the real Light Phone III (LightOS).
